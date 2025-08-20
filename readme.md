@@ -38,7 +38,7 @@ Because we do not collect or store personal data:
 ## Changes to This Policy
 
 We may update this Privacy Policy from time to time. The latest version will always be available at:
-[https://jopeymonster.github.io/privacy-policy/](https://jopeymonster.github.io/privacy-policy/)
+[https://jopeymonster.github.io/privacy/](https://jopeymonster.github.io/privacy/)
 
 ---
 
